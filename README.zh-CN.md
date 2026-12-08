@@ -112,7 +112,7 @@ dependencies {
 }
 ```
 
-库自身不声明任何运行时依赖（Paper 只是 compile-only），所以打包要做的只是把它的类放进你的插件 JAR，例如借助 Gradle Shadow 插件。捆绑该库分发出去的插件需要履行 [许可证](#许可证) 里 GPL-3.0 的义务。
+库自身不声明任何运行时依赖（Paper 只是 compile-only），所以打包要做的只是把它的类放进你的插件 JAR，例如借助 Gradle Shadow 插件。捆绑该库分发的插件可以保留自己的许可证，但需要履行 [许可证](#许可证) 里 LGPL-3.0 的义务。
 
 ## 第一个界面
 
@@ -303,4 +303,6 @@ Fork 仓库后在新分支上开发，提 PR 时请说明动机而不只是改�
 
 ## 许可证
 
-本库依据 GNU General Public License v3 分发，条款见 [LICENSE](LICENSE)。
+本库依据 [GNU 宽通用公共许可证第 3 版](https://www.gnu.org/licenses/lgpl-3.0.html)（LGPL-3.0）分发，条款见 [LICENSE](LICENSE)。
+
+链接或捆绑本库的插件可以保留自己的许可证。当本库的类被放进插件 JAR 一起分发时，适用 LGPL-3.0 第 4 条：保留本许可证声明、公开本库源码，并允许用户替换被打包的库（例如把本库作为独立 JAR 分发，或让被打包的类易于替换）。

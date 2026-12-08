@@ -112,7 +112,7 @@ dependencies {
 }
 ```
 
-The library adds no runtime dependency of its own — Paper is compile-only — so packaging means getting its classes into your plugin JAR, for example with the Gradle Shadow plugin. A plugin distributed with the library bundled carries the GPL-3.0 obligations described in [License](#license).
+The library adds no runtime dependency of its own — Paper is compile-only — so packaging means getting its classes into your plugin JAR, for example with the Gradle Shadow plugin. A plugin that bundles the library may keep its own license, but must satisfy the LGPL-3.0 obligations described in [License](#license).
 
 ## Your first GUI
 
@@ -303,4 +303,6 @@ Fork the repository, work on a branch, and open a pull request that explains the
 
 ## License
 
-Distributed under the GNU General Public License v3, as described in [LICENSE](LICENSE).
+Distributed under the [GNU Lesser General Public License v3.0](https://www.gnu.org/licenses/lgpl-3.0.html), as described in [LICENSE](LICENSE).
+
+Plugins that link against or bundle the library may keep their own license. When the library's classes are shipped inside a plugin JAR, LGPL-3.0 section 4 applies: keep this license notice, make the library source available, and let users replace the bundled library (for example by shipping the library as a separate JAR, or by keeping the bundled classes easy to swap).
